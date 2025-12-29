@@ -1,4 +1,4 @@
 void main() {
-  final a = 1;
+  final a = 2 + 2;
   print(a);
 }
